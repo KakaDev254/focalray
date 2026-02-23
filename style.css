@@ -73,6 +73,47 @@ h3,
 .btn-primary-custom:hover {
   background: #163a69;
 }
+/* REMOVE DEFAULT BOOTSTRAP ICON */
+.navbar-toggler {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* HAMBURGER LINES */
+.toggler-icon {
+  width: 28px;
+  height: 2px;
+  background: #0f2744;
+  display: block;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.middle-bar {
+  margin: 6px 0;
+}
+
+/* ANIMATION TO X */
+.navbar-toggler[aria-expanded="true"] .top-bar {
+  transform: rotate(45deg);
+  top: 8px;
+  position: relative;
+}
+
+.navbar-toggler[aria-expanded="true"] .middle-bar {
+  opacity: 0;
+}
+
+.navbar-toggler[aria-expanded="true"] .bottom-bar {
+  transform: rotate(-45deg);
+  top: -8px;
+  position: relative;
+}
 
 /* HERO */
 .hero {
